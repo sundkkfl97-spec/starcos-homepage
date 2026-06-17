@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STAR COSME | 世界とつながる化粧品ビジネス</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=20260614002" />
+  <link rel="stylesheet" href="css/hero-mobile.css?v=20260614002" />
+  <link rel="stylesheet" href="css/professional.css?v=20260614002" />
+</head>
+<body>
+
+  <!-- ═══ HEADER ═══ -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#home" class="header-logo">
+        <img src="images/logo-header.svg" alt="STAR COSME" width="185" height="23" />
+      </a>
+      <nav class="header-nav">
+        <a href="#professional">化粧品輸入代行</a>
+        <a href="#service-map">物流代行</a>
+        <a href="#howtowork">販売支援</a>
+        <a href="#howtowork">認証試験代行</a>
+        <a href="#counseling">よくあるご質問</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#counseling" class="btn-contact">
+          <img src="images/icon-mail.svg" alt="" width="16" height="13" />
+          <span class="btn-contact-text">ご相談はこちら</span>
+        </a>
+        <a href="tel:0362337416" class="btn-phone">
+          <img src="images/icon-phone.svg" alt="" width="16" height="16" />
+          <span class="btn-phone-text">03-6233-7416</span>
+        </a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="メニュー" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="drawer-title">メニュー</span>
+      <button class="drawer-close" id="drawerClose" aria-label="閉じる">✕</button>
+    </div>
+    <nav class="drawer-nav">
+      <a href="#professional">化粧品輸入代行</a>
+      <a href="#service-map">物流代行</a>
+      <a href="#howtowork">販売支援</a>
+      <a href="#howtowork">認証試験代行</a>
+      <a href="#counseling">よくあるご質問</a>
+    </nav>
+    <div class="drawer-footer">
+      <a href="#counseling" class="btn-contact">
+        <img src="images/icon-mail.svg" alt="" width="18" height="14" />
+        ご相談はこちら
+      </a>
+      <a href="tel:0362337416" class="btn-phone btn-phone--full">
+        <img src="images/icon-phone.svg" alt="" width="20" height="20" />
+        03-6233-7416
+      </a>
+    </div>
+  </div>
+
+  <!-- ═══ HERO (MOBILE ≤768px) ═══ -->
+  <section class="hero-mob" id="home-mobile">
+    <div class="mob-canvas">
+      <div class="mob-sky"></div>
+      <div class="mob-sea"></div>
+      <div class="mob-grass"></div>
+      <div class="mob-road" style="top: 80%; height: 3.6%;">
+        <img src="images/bg-road.svg" alt="" aria-hidden="true" />
+      </div>
+      <div class="mob-el anim-wave" style="left: 5%; top: 66%; width: 8%; --wd:0s" aria-hidden="true">
+        <img src="images/svg/ill-wave-01.svg" alt="" />
+      </div>
+      <div class="mob-el anim-wave" style="left: 40%; top: 67%; width: 7%; --wd:0.6s" aria-hidden="true">
+        <img src="images/svg/ill-wave-02.svg" alt="" />
+      </div>
+      <div class="mob-el anim-wave" style="left: 78%; top: 65%; width: 8%; --wd:1.2s" aria-hidden="true">
+        <img src="images/svg/ill-wave-01.svg" alt="" />
+      </div>
+      <div class="mob-el" style="left: 0%; top: 73%; width: 22%;" aria-hidden="true">
+        <img src="images/svg/ill-bg-trees-01.svg" alt="" />
+      </div>
+      <div class="mob-el" style="left: 25%; top: 74%; width: 11%;" aria-hidden="true">
+        <img src="images/svg/ill-bg-trees-02.svg" alt="" />
+      </div>
+      <div class="mob-el" style="left: 45%; top: 75%; width: 30%;" aria-hidden="true">
+        <img src="images/svg/ill-bg-trees-03.svg" alt="" />
+      </div>
+      <div class="mob-el" style="left: 78%; top: 73%; width: 22%;" aria-hidden="true">
+        <img src="images/svg/ill-bg-trees-01.svg" alt="" />
+      </div>
+      <div class="mob-el" style="left: 5%; top: 51%; width: 55%;" aria-hidden="true">
+        <img src="images/svg/ill-ship.svg" alt="" />
+      </div>
+      <div class="mob-el" style="left: 35%; top: 84%; width: 35%;" aria-hidden="true">
+        <img src="images/svg/ill-store.svg" alt="" />
+      </div>
+      <div class="mob-el" style="left: 52%; top: 66%; width: 45%;" aria-hidden="true">
+        <img src="images/svg/ill-warehouse.svg" alt="" />
+      </div>
+      <div class="mob-el anim-drive" style="left: 15%; top: 78.5%; width: 16%; --dd:0.8s" aria-hidden="true">
+        <img src="images/svg/ill-car-mint.svg" alt="" />
+      </div>
+      <div class="mob-el anim-drive" style="left: 38%; top: 75.5%; width: 28%; --dd:0.2s" aria-hidden="true">
+        <img src="images/svg/ill-truck.svg" alt="" />
+      </div>
+      <div class="mob-el anim-float" style="left: 65%; top: 55%; width: 7%; --fd:0s" aria-hidden="true">
+        <img src="images/svg/ill-cloud-lotion.svg" alt="" />
+      </div>
+      <div class="mob-el anim-float" style="left: 15%; top: 45%; width: 6%; --fd:1.3s" aria-hidden="true">
+        <img src="images/svg/ill-cloud-perfume.svg" alt="" />
+      </div>
+      <div class="mob-el anim-float" style="left: 80%; top: 48%; width: 6.9%; --fd:2.1s" aria-hidden="true">
+        <img src="images/svg/ill-cloud-shadow.svg" alt="" />
+      </div>
+      <div class="mob-el" style="left: 28%; top: 88%; width: 16%;" aria-hidden="true">
+        <img src="images/svg/ill-desk-guide.svg" alt="" />
+      </div>
+      <div class="mob-el anim-float" style="left: 20%; top: 68%; width: 16%; --fd:1s" aria-hidden="true">
+        <img src="images/svg/ill-character-painter.svg" alt="" />
+      </div>
+      <div class="mob-el anim-float" style="left: 70%; top: 83%; width: 14%; --fd:0.5s" aria-hidden="true">
+        <img src="images/svg/ill-object-bench-family.svg" alt="" />
+      </div>
+      <div class="mob-el anim-run" style="left: 8%; top: 90%; width: 7%; --rd:0s" aria-hidden="true">
+        <img src="images/svg/ill-character-kid-running-1.svg" alt="" />
+      </div>
+      <div class="mob-el anim-run" style="left: 17%; top: 90%; width: 7%; --rd:0.25s" aria-hidden="true">
+        <img src="images/svg/ill-character-kid-running-2.svg" alt="" />
+      </div>
+      <div class="mob-el anim-drive" style="left: 15%; top: 82%; width: 14%; --dd:0.6s" aria-hidden="true">
+        <img src="images/svg/ill-character-bicycle.svg" alt="" />
+      </div>
+      <div class="mob-el anim-float" style="left: 83%; top: 88%; width: 12%; --fd:1.4s" aria-hidden="true">
+        <img src="images/svg/ill-character-family-pointing.svg" alt="" />
+      </div>
+      <div class="mob-el anim-float" style="left: 38%; top: 92%; width: 6%; --fd:0.3s" aria-hidden="true">
+        <img src="images/svg/ill-character-woman.svg" alt="" />
+      </div>
+      <div class="mob-el anim-float" style="left: 43%; top: 68%; width: 7%; --fd:0.9s" aria-hidden="true">
+        <img src="images/svg/ill-character-kid-waving.svg" alt="" />
+      </div>
+      <div class="mob-el mob-el-bottom" style="left: -1%; width: 30%;" aria-hidden="true">
+        <img src="images/svg/ill-bg-bushes-left.svg" alt="" />
+      </div>
+      <div class="mob-el mob-el-bottom" style="right: -1%; width: 32%;" aria-hidden="true">
+        <img src="images/svg/ill-bg-bushes-right.svg" alt="" />
+      </div>
+      <div class="mob-el mob-logo-wrap" style="left: 14%; top: 22%; width: 72%;">
+        <img src="images/svg/logo.svg" alt="STAR COSME" />
+        <p class="mob-catch">世界とつながる化粧品ビジネス</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ HERO (DESKTOP >768px) ═══ -->
+  <section class="section-hero" id="home">
+    <div class="hero-canvas">
+
+      <!-- 배경 레이어 -->
+      <div class="hero-bg-sky"></div>
+      <div class="hero-bg-sea"></div>
+      <div class="hero-bg-grass"></div>
+      <div class="hero-bg-road">
+        <img src="images/bg-road.svg" alt="" aria-hidden="true" />
+      </div>
+
+      <!-- 구름 (float 애니메이션) -->
+      <div class="hero-el anim-float" style="left:41.10%;top:57.23%;width:3.39%;height:5.65%;--fd:0s" aria-hidden="true">
+        <img src="images/svg/ill-cloud-lotion.svg" alt="" />
+      </div>
+      <div class="hero-el anim-float" style="left:13.26%;top:46.76%;width:2.76%;height:5.00%;--fd:1.4s" aria-hidden="true">
+        <img src="images/svg/ill-cloud-perfume.svg" alt="" />
+      </div>
+      <div class="hero-el anim-float" style="left:81.93%;top:51.76%;width:4.64%;height:5.09%;--fd:0.8s" aria-hidden="true">
+        <img src="images/svg/ill-cloud-shadow.svg" alt="" />
+      </div>
+
+      <!-- 산 (배경) -->
+      <div class="hero-el anim-breathe" style="left:78.91%;top:65.00%;width:17.29%;height:6.48%;--bd:0s" aria-hidden="true">
+        <img src="images/svg/ill-hero-mountain.svg" alt="" />
+      </div>
+
+      <!-- 송전탑 -->
+      <div class="hero-el" style="left:88.50%;top:67.59%;width:2.71%;height:16.57%" aria-hidden="true">
+        <img src="images/svg/ill-powerline.svg" alt="" />
+      </div>
+
+      <!-- 배 (Ship) -->
+      <div class="hero-el anim-breathe" style="left:6.77%;top:55.83%;width:22.60%;height:21.48%;--bd:1s" aria-hidden="true">
+        <img src="images/svg/ill-ship.svg" alt="Ship" />
+      </div>
+
+      <!-- 나무들 -->
+      <div class="hero-el anim-sway" style="left:3.80%;top:72.96%;width:9.64%;height:10.83%;--sd:0s" aria-hidden="true">
+        <img src="images/svg/ill-bg-trees-01.svg" alt="" />
+      </div>
+      <div class="hero-el anim-sway" style="left:30.00%;top:74.81%;width:5.26%;height:9.07%;--sd:0.7s" aria-hidden="true">
+        <img src="images/svg/ill-bg-trees-02.svg" alt="" />
+      </div>
+      <div class="hero-el anim-sway" style="left:37.97%;top:73.15%;width:18.90%;height:10.46%;--sd:1.2s" aria-hidden="true">
+        <img src="images/svg/ill-bg-trees-03.svg" alt="" />
+      </div>
+      <div class="hero-el anim-sway" style="left:62%;top:72%;width:9%;height:10%;--sd:0.4s" aria-hidden="true">
+        <img src="images/svg/ill-bg-trees-01.svg" alt="" />
+      </div>
+
+      <!-- 가게 (Store) -->
+      <div class="hero-el anim-breathe" style="left:44.22%;top:73.24%;width:18.96%;height:24.44%;--bd:0.5s" aria-hidden="true">
+        <img src="images/svg/ill-store.svg" alt="Store" />
+      </div>
+
+      <!-- 창고 (Warehouse) -->
+      <div class="hero-el anim-breathe" style="left:70.05%;top:62.41%;width:18.39%;height:21.76%;--bd:1.5s" aria-hidden="true">
+        <img src="images/svg/ill-warehouse.svg" alt="Warehouse" />
+      </div>
+
+      <!-- 덤불 (앞 레이어) -->
+      <div class="hero-el hero-el-bottom" style="left:0%;width:14.27%;" aria-hidden="true">
+        <img src="images/svg/ill-bg-bushes-left.svg" alt="" />
+      </div>
+      <div class="hero-el hero-el-bottom" style="right:0%;width:16.04%;" aria-hidden="true">
+        <img src="images/svg/ill-bg-bushes-right.svg" alt="" />
+      </div>
+
+      <!-- 트럭 (drive 애니메이션) -->
+      <div class="hero-el anim-drive" style="left:64.01%;top:76.76%;width:10.42%;height:10.00%;--dd:0.2s" aria-hidden="true">
+        <img src="images/svg/ill-truck.svg" alt="Truck" />
+      </div>
+
+      <!-- 자동차들 -->
+      <div class="hero-el anim-drive" style="left:14.32%;top:80.65%;width:6.61%;height:6.20%;--dd:0.8s" aria-hidden="true">
+        <img src="images/svg/ill-car-mint.svg" alt="" />
+      </div>
+      <div class="hero-el anim-drive" style="left:32.03%;top:81.02%;width:5.63%;height:5.93%;--dd:0.4s" aria-hidden="true">
+        <img src="images/svg/ill-car-yellow.svg" alt="" />
+      </div>
+
+      <!-- 캐릭터들 -->
+      <div class="hero-el anim-float" style="left:38.49%;top:86.02%;width:2.03%;height:8.43%;--fd:0.3s" aria-hidden="true">
+        <img src="images/svg/ill-character-woman.svg" alt="" />
+      </div>
+      <div class="hero-el anim-drive" style="left:79.84%;top:87.22%;width:5.26%;height:8.43%;--dd:0.6s" aria-hidden="true">
+        <img src="images/svg/ill-character-bicycle.svg" alt="" />
+      </div>
+      <div class="hero-el anim-float" style="left:90.63%;top:83.24%;width:4.74%;height:8.98%;--fd:1s" aria-hidden="true">
+        <img src="images/svg/ill-character-family-pointing.svg" alt="" />
+      </div>
+      <div class="hero-el anim-float" style="left:8.5%;top:85%;width:2.65%;height:6.57%;--fd:0.9s" aria-hidden="true">
+        <img src="images/svg/ill-character-kid-waving.svg" alt="" />
+      </div>
+      <div class="hero-el anim-run" style="left:19.49%;top:86.85%;width:2.97%;height:7.13%;--rd:0s" aria-hidden="true">
+        <img src="images/svg/ill-character-painter.svg" alt="" />
+      </div>
+      <div class="hero-el anim-float" style="left:30.1%;top:90%;width:5.57%;height:7.96%;--fd:0.5s" aria-hidden="true">
+        <img src="images/svg/ill-object-bench-family.svg" alt="" />
+      </div>
+      <div class="hero-el anim-run" style="left:71.2%;top:89%;width:2.97%;height:7.13%;--rd:0.1s" aria-hidden="true">
+        <img src="images/svg/ill-character-kid-running-1.svg" alt="" />
+      </div>
+      <div class="hero-el anim-run" style="left:75%;top:89%;width:3.13%;height:6.67%;--rd:0.25s" aria-hidden="true">
+        <img src="images/svg/ill-character-kid-running-2.svg" alt="" />
+      </div>
+      <div class="hero-el anim-float" style="left:36.2%;top:96%;width:1.35%;height:2.31%;--fd:1.7s" aria-hidden="true">
+        <img src="images/svg/ill-cat-1.svg" alt="" />
+      </div>
+
+      <!-- 안내판 -->
+      <div class="hero-el" style="left:41%;top:85.4%;width:6.67%;height:12.59%" aria-hidden="true">
+        <img src="images/svg/ill-desk-guide.svg" alt="" />
+      </div>
+
+      <!-- 로고 + 캐치카피 (벡터 SVG) -->
+      <div class="hero-logo-wrap">
+        <img src="images/svg/logo.svg" alt="STAR COSME" class="hero-logo-img" />
+        <p class="hero-tagline">世界とつながる化粧品ビジネス</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ PROFESSIONAL ═══ -->
+  <section class="section-professional" id="professional">
+    <div class="pro-inner">
+      <div class="pro-header">
+        <h2 class="pro-title">化粧品輸入代行のプロフェッショナル</h2>
+        <p class="pro-subtitle">長年培ってきたノウハウと真心を込めて、お客様のビジネスを丁寧にサポートします。</p>
+      </div>
+      <div class="pro-right">
+        <img src="images/tropy.svg" alt="Professional illustration" class="pro-illus-single pro-anim-float" />
+      </div>
+      <div class="feature-grid">
+        <div class="card-wrap">
+          <img class="card-pin-img" src="svg/card-pin.svg" alt="" />
+          <div class="card-feature">
+            <div class="card-inner">
+              <span class="card-num">01</span>
+              <div class="card-content">
+                <img class="card-stars-img" src="svg/card-stars.svg" alt="★★★★★" />
+                <p class="card-text">分かりやすく<br>合理的な価格</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card-wrap">
+          <img class="card-pin-img" src="svg/card-pin.svg" alt="" />
+          <div class="card-feature">
+            <div class="card-inner">
+              <span class="card-num">02</span>
+              <div class="card-content">
+                <img class="card-stars-img" src="svg/card-stars.svg" alt="★★★★★" />
+                <p class="card-text">マルチランゲージ<br>グローバル対応</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card-wrap">
+          <img class="card-pin-img" src="svg/card-pin.svg" alt="" />
+          <div class="card-feature">
+            <div class="card-inner">
+              <span class="card-num">03</span>
+              <div class="card-content">
+                <img class="card-stars-img" src="svg/card-stars.svg" alt="★★★★★" />
+                <p class="card-text">長い歴史と<br>豊富な経験</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card-wrap">
+          <img class="card-pin-img" src="svg/card-pin.svg" alt="" />
+          <div class="card-feature">
+            <div class="card-inner">
+              <span class="card-num">04</span>
+              <div class="card-content">
+                <img class="card-stars-img" src="svg/card-stars.svg" alt="★★★★★" />
+                <p class="card-text">自社研究<br>センター保有</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card-wrap">
+          <img class="card-pin-img" src="svg/card-pin.svg" alt="" />
+          <div class="card-feature">
+            <div class="card-inner">
+              <span class="card-num">05</span>
+              <div class="card-content">
+                <img class="card-stars-img" src="svg/card-stars.svg" alt="★★★★★" />
+                <p class="card-text">自社物流<br>センター保有</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="pro-characters">
+
+      <!-- 잔디 -->
+      <div class="ch" style="left:93.82%;top:65.74%;width:6%;height:11.16%;"><img src="svg/ill-bg-grass-03.svg" alt="" /></div>
+      <div class="ch" style="left:47.2%;top:16.73%;width:6%;height:11.16%;"><img src="svg/ill-bg-grass-02.svg" alt="" /></div>
+      <div class="ch" style="left:16.72%;top:80.51%;width:6%;height:11.16%;"><img src="svg/ill-bg-grass-01.svg" alt="" /></div>
+
+      <!-- 가족 (엄마 + 아이) -->
+      <div class="ch" style="left:0;top:24.3%;width:13.5%;height:66.14%;">
+        <img src="svg/ill-character-family-walking.svg" style="width:100%;height:100%;object-fit:contain;" alt="" />
+      </div>
+
+      <!-- 쿠션 캐릭터 (float) -->
+      <div class="ch pro-anim-float" style="left:19.02%;top:4.01%;width:8.67%;height:64.14%;--pfd:0.8s">
+        <img src="svg/ill-character-cushion.svg" style="width:100%;height:100%;object-fit:contain;" alt="" />
+      </div>
+
+      <!-- 스프레이 캐릭터 (float) -->
+      <div class="ch pro-anim-float" style="left:33.2%;top:15.14%;width:6.01%;height:84.86%;--pfd:0.4s">
+        <img src="svg/ill-character-spray.svg" style="width:100%;height:100%;object-fit:contain;" alt="" />
+      </div>
+
+      <!-- 달리는 아이 01 (좌우반전) -->
+      <div class="ch" style="left:57.65%;top:12.35%;width:7.92%;height:50.6%;transform:scaleX(-1);">
+        <img src="svg/ill-character-kid-running-01.svg" style="width:100%;height:100%;object-fit:contain;" alt="" />
+      </div>
+
+      <!-- 달리는 아이 02 (좌우반전) -->
+      <div class="ch" style="left:68.79%;top:52.19%;width:8.25%;height:47.41%;transform:scaleX(-1);">
+        <img src="svg/ill-character-kid-running-02.svg" style="width:100%;height:100%;object-fit:contain;" alt="" />
+      </div>
+
+      <!-- 크림 캐릭터 (float) -->
+      <div class="ch pro-anim-float" style="left:84.17%;top:3.19%;width:6.17%;height:77.29%;--pfd:1.2s">
+        <img src="svg/ill-character-cream.svg" style="width:100%;height:100%;object-fit:contain;" alt="" />
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ HOW TO WORK ═══ -->
+  <section class="section-howtowork" id="howtowork">
+    <div class="content-board">
+
+      <!-- 배경 -->
+      <div class="board-bg-img">
+        <img src="images/board-bg.svg" alt="" />
+      </div>
+
+      <!-- 좌측 영역: 칩 리스트 그룹 -->
+      <div class="chip-list-group">
+
+        <!-- 칩 행 -->
+        <div class="chip-list">
+          <span class="chip"><span class="chip-hash">#</span>国内販売流通支援</span>
+          <span class="chip"><span class="chip-hash">#</span>OEM製造の請負</span>
+          <span class="chip"><span class="chip-hash">#</span>化粧品の輸入・輸出代行</span>
+          <span class="chip"><span class="chip-hash">#</span>製品企画及び開発</span>
+
+          <!-- 가이드 캐릭터 -->
+          <div class="ill-char-guide">
+            <img src="images/svg/ill-character-guide.svg" alt="" />
+          </div>
+
+          <!-- 말풍선 -->
+          <div class="speech-bubble">
+            <p>お客様それぞれのご要望に</p>
+            <p>柔軟にお応えします。</p>
+          </div>
+        </div>
+
+        <!-- 텍스트 카드 -->
+        <div class="board-text-group">
+          <div class="deco-tape"></div>
+          <h3 class="board-title">安全性と品質管理を支える、万全な体制</h3>
+          <div class="board-body">
+            <p>化粧品を日本へ輸入・販売するためには、薬機法（医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律／旧称 薬事法）をはじめとする厳格な法規制への対応が必要です。日本の化粧品に関する安全基準は世界でも高い水準を誇り、輸入から販売までの各プロセスにおいて徹底した品質管理が求められます。特に、輸入時の成分確認や各種検査、販売後の品質維持・安全管理などは、消費者の安心・安全を守るうえで欠かせません。</p>
+            <p>当社では、大手化粧品メーカーで実務経験を積んだ専門スタッフが輸入化粧品の品質管理を担当し、GQP（Good Quality Practice／品質保証の基準）及び GVP（Good Vigilance Practice／安全管理の基準）の基に厳格なプロセス管理を行っています。行政機関や有関団体、内外部試験機関との連携による各種検査はもちろん、適した環境での保管や物流管理、市場での品質に関するお問い合わせやクレーム対応まで、一貫したサポート体制を構築しています。</p>
+            <p>また当社は、東京都管轄の下で化粧品製造業、化粧品製造販売業、医薬部外品製造業、医薬部外品製造販売業、一部の麻薬成分取扱許可まで幅広い許認可を保有し、法令遵守と品質管理の両面から、お客様が安心して事業を展開できる環境をご提供します。</p>
+          </div>
+        </div>
+
+      </div><!-- /chip-list-group -->
+
+      <!-- 우측 영역: 일러스트 -->
+      <div class="ill-microscope">
+        <img src="images/ill-microscope.svg" alt="" />
+      </div>
+
+      <!-- 왼쪽 일러스트 -->
+      <div class="ill-lab-cosmetics">
+        <img src="images/ill-lab-cosmetics.svg" alt="" />
+      </div>
+
+    </div><!-- /content-board -->
+  </section>
+
+  <!-- ═══ SERVICE MAP ═══ -->
+  <section class="section-service-map" id="service-map">
+
+    <!-- bg 레이어 (전체 너비) -->
+    <img src="images/svg/bg-group.svg" alt="" class="sm-bg" />
+
+    <!-- 산·구름 레이어 (배경 바로 위) -->
+    <div class="sm-mountain-layer">
+      <img class="sm-char sm-char--mauntin"          src="images/svg/ill-mauntin.svg"                   alt="">
+      <img class="sm-char sm-char--mountain"         src="images/svg/ill-mountain.svg"                  alt="">
+      <img class="sm-char sm-char--cloud-shadow"     src="images/svg/ill-cloud-shadow.svg"              alt="">
+      <img class="sm-char sm-char--cloud-perfume"    src="images/svg/ill-cloud-perfume.svg"             alt="">
+      <img class="sm-char sm-char--cloud-lotion"     src="images/svg/ill-cloud-lotion.svg"              alt="">
+    </div>
+
+    <!-- 나무·자동차·파도 꾸밈 레이어 -->
+    <div class="sm-deco-layer">
+
+      <!-- 파도 (바다 위) -->
+      <img class="sm-deco sm-deco--wave-01" src="images/svg/ill-wave-01.svg" alt="">
+      <img class="sm-deco sm-deco--wave-02" src="images/svg/ill-wave-02.svg" alt="">
+      <img class="sm-deco sm-deco--wave-03" src="images/svg/ill-wave-03.svg" alt="">
+      <img class="sm-deco sm-deco--wave-04" src="images/svg/ill-wave-01.svg" alt="">
+      <img class="sm-deco sm-deco--wave-05" src="images/svg/ill-wave-02.svg" alt="">
+
+      <!-- 나무 -->
+      <img class="sm-deco sm-deco--tree-01" src="images/svg/ill-bg-trees-01.svg" alt="">
+      <img class="sm-deco sm-deco--tree-02" src="images/svg/ill-bg-trees-02.svg" alt="">
+      <img class="sm-deco sm-deco--tree-03" src="images/svg/ill-bg-trees-03.svg" alt="">
+      <img class="sm-deco sm-deco--tree-04" src="images/svg/ill-bg-trees-01.svg" alt="">
+      <img class="sm-deco sm-deco--tree-05" src="images/svg/ill-bg-trees-03.svg" alt="">
+      <img class="sm-deco sm-deco--tree-06" src="images/svg/ill-bg-trees-03.svg" alt="">
+      <img class="sm-deco sm-deco--tree-07" src="images/svg/ill-bg-trees-02.svg" alt="">
+      <img class="sm-deco sm-deco--tree-08" src="images/svg/ill-bg-trees-01.svg" alt="">
+      <img class="sm-deco sm-deco--tree-09" src="images/svg/ill-bg-trees-01.svg" alt="">
+      <img class="sm-deco sm-deco--tree-10" src="images/svg/ill-bg-trees-03.svg" alt="">
+      <img class="sm-deco sm-deco--tree-11" src="images/svg/ill-bg-trees-02.svg" alt="">
+
+      <!-- 자동차 -->
+      <img class="sm-deco sm-deco--car-01"  src="images/svg/ill-car-yellow.svg"  alt="">
+      <img class="sm-deco sm-deco--car-02"  src="images/svg/ill-car-mint.svg"    alt="">
+      <img class="sm-deco sm-deco--car-03"  src="images/svg/ill-car-mint.svg"    alt="">
+      <img class="sm-deco sm-deco--car-04"  src="images/svg/ill-car-yellow.svg"  alt="">
+      <img class="sm-deco sm-deco--house-01" src="images/svg/ill-house-01.svg" alt="">
+      <img class="sm-deco sm-deco--house-02" src="images/svg/ill-house-02.svg" alt="">
+      <img class="sm-deco sm-deco--house-03" src="images/svg/ill-house-03.svg" alt="">
+      <img class="sm-deco sm-deco--house-04" src="images/svg/ill-house-04.svg" alt="">
+      <img class="sm-deco sm-deco--house-05" src="images/svg/ill-house-05.svg" alt="">
+
+    </div>
+
+    <!-- 캐릭터 레이어 -->
+    <div class="sm-char-layer">
+      <img class="sm-char sm-char--fountain"         src="images/svg/ill-character-fountain.svg"        alt="">
+      <img class="sm-char sm-char--family-01"        src="images/svg/ill-character-family-01.svg"       alt="">
+      <img class="sm-char sm-char--family-02"        src="images/svg/ill-characte-family-02.svg"        alt="">
+      <img class="sm-char sm-char--bicycle"          src="images/svg/ill-character-bicycle.svg"         alt="">
+      <img class="sm-char sm-char--painter"          src="images/svg/ill-character-painter.svg"         alt="">
+      <img class="sm-char sm-char--woman"            src="images/svg/ill-character-woman.svg"           alt="">
+      <img class="sm-char sm-char--kid-running-01"   src="images/svg/ill-character-kid-running-01.svg"  alt="">
+      <img class="sm-char sm-char--kid-running-02"   src="images/svg/ill-character-kid-running-02.svg"  alt="">
+      <img class="sm-char sm-char--kid-waving"       src="images/svg/ill-character-kid-waving.svg"      alt="">
+      <img class="sm-char sm-char--cat-01"           src="images/svg/ill-character-cat-01.svg"          alt="">
+      <img class="sm-char sm-char--cat-02"           src="images/svg/ill-character-cat-02.svg"          alt="">
+      <img class="sm-char sm-char--truck"            src="images/svg/ill-truck.svg"                     alt="">
+      <img class="sm-char sm-char--mailbox-01"       src="images/svg/ill-mailbox-01.svg"                alt="">
+      <img class="sm-char sm-char--mailbox-02"       src="images/svg/ill-mailbox-02.svg"                alt="">
+      <img class="sm-char sm-char--powerline"        src="images/svg/ill-powerline.svg"                 alt="">
+      <img class="sm-char sm-char--office"           src="images/svg/ill-office.svg"                    alt="">
+      <img class="sm-char sm-char--factory-crane"    src="images/svg/ill-factory-crane.svg"             alt="">
+    </div>
+
+    <!-- 꽃 레이어 (맨 앞) -->
+    <div class="sm-flower-layer">
+      <img class="sm-flower sm-flower--01" src="svg/ill-flower-01.svg" alt="">
+      <img class="sm-flower sm-flower--02" src="svg/ill-flower-02.svg" alt="">
+      <img class="sm-flower sm-flower--03" src="svg/ill-flower-03.svg" alt="">
+      <img class="sm-flower sm-flower--04" src="svg/ill-flower-04.svg" alt="">
+      <img class="sm-flower sm-flower--05" src="svg/ill-flower-05.svg" alt="">
+      <img class="sm-flower sm-flower--06" src="svg/ill-flower-06.svg" alt="">
+      <img class="sm-flower sm-flower--07" src="svg/ill-flower-07.svg" alt="">
+      <img class="sm-flower sm-flower--08" src="svg/ill-flower-08.svg" alt="">
+      <img class="sm-flower sm-flower--09" src="svg/ill-flower-09.svg" alt="">
+      <img class="sm-flower sm-flower--10" src="svg/ill-flower-10.svg" alt="">
+      <img class="sm-bench sm-bench--01" src="svg/ill-bench.svg" alt="">
+    </div>
+
+    <!-- 컨텐츠 레이어 (1200px 오버레이) -->
+    <div class="service-map-inner">
+      <div class="sm-header">
+        <h2 class="sm-title">サービスメニュー</h2>
+        <p class="sm-subtitle">スターコスメが提供する輸入代行サービス一覧</p>
+      </div>
+
+      <div class="service-group">
+
+        <!-- 배 건물 -->
+        <a href="#counseling" class="sm-building sm-building--ship">
+          <img src="images/svg/ill-ship-default.svg" class="sm-bld-default" alt="輸入代行センター">
+          <img src="images/svg/ill-ship-hover.svg" class="sm-bld-hover" alt="輸入代行センター">
+        </a>
+
+        <!-- 오피스 건물 -->
+        <a href="#counseling" class="sm-building sm-building--office">
+          <img src="images/svg/ill-office-default.svg" class="sm-bld-default" alt="オフィスビル">
+          <img src="images/svg/ill-office-hover.svg" class="sm-bld-hover" alt="オフィスビル">
+        </a>
+
+        <!-- 스토어 건물 -->
+        <a href="#counseling" class="sm-building sm-building--store">
+          <img src="images/svg/link-building-store.svg" class="sm-bld-default" alt="ショップ">
+          <img src="images/svg/ill-store-hover.svg" class="sm-bld-hover" alt="ショップ">
+        </a>
+
+        <!-- 센터 건물 -->
+        <a href="#counseling" class="sm-building sm-building--center">
+          <img src="images/svg/ill-center-default.svg" class="sm-bld-default" alt="センター">
+          <img src="images/svg/ill-center-hover.svg" class="sm-bld-hover" alt="センター">
+        </a>
+
+        <!-- 기타 건물 -->
+        <a href="#counseling" class="sm-building sm-building--other">
+          <img src="images/svg/ill-other-default.svg" class="sm-bld-default" alt="その他">
+          <img src="images/svg/ill-other-hover.svg" class="sm-bld-hover" alt="その他">
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ═══ CATEGORY ═══ -->
+  <section class="section-category" id="category">
+    <div class="category-layout">
+      <div class="category-truck-bg">
+        <img src="images/section-category.png" alt="輸入実績 イラスト" class="section-full-img" />
+      </div>
+      <div class="category-overlay">
+        <div class="category-header">
+          <h2 class="section-title-large">輸入実績</h2>
+          <p>世界各国から求められ輸入した、<br/>様々な製品カテゴリをご案内します。</p>
+          <div class="category-nav">
+            <button class="cat-btn cat-prev" aria-label="前へ">←</button>
+            <button class="cat-btn cat-next" aria-label="次へ">→</button>
+          </div>
+        </div>
+        <div class="category-cards">
+          <div class="category-card">
+            <div class="card-badge">化粧品</div>
+            <h3>スキンケア</h3>
+            <p>基礎化粧品から<br/>高機能美容製品まで</p>
+            <hr class="card-divider" />
+            <ul>
+              <li>クレンジング</li>
+              <li>美容液</li>
+              <li>化粧水</li>
+              <li>クリーム</li>
+            </ul>
+          </div>
+          <div class="category-card">
+            <div class="card-badge">化粧品</div>
+            <h3>メイクアップ</h3>
+            <p>トレンドを取り入れた<br/>人気化粧品</p>
+            <hr class="card-divider" />
+            <ul>
+              <li>ファンデーション</li>
+              <li>口紅</li>
+              <li>アイシャドウ</li>
+              <li>マスカラ</li>
+            </ul>
+          </div>
+          <div class="category-card">
+            <div class="card-badge">化粧品</div>
+            <h3>ヘアケア</h3>
+            <p>ヘアケアから<br/>機能性ヘア製品まで</p>
+            <hr class="card-divider" />
+            <ul>
+              <li>シャンプー</li>
+              <li>コンディショナー</li>
+              <li>ヘアエッセンス</li>
+              <li>スタイリング剤</li>
+            </ul>
+          </div>
+          <div class="category-card">
+            <div class="card-badge">化粧品</div>
+            <h3>香水</h3>
+            <p>上質で特別な<br/>時間を演出</p>
+            <hr class="card-divider" />
+            <ul>
+              <li>ボディミスト</li>
+              <li>オード・パルファム</li>
+              <li>オード・トワレ</li>
+              <li>アロマオイル</li>
+            </ul>
+          </div>
+          <div class="category-card">
+            <div class="card-badge">化粧品</div>
+            <h3>ボディケア</h3>
+            <p>全身をケアする<br/>日常のアイテム</p>
+            <hr class="card-divider" />
+            <ul>
+              <li>ボディローション</li>
+              <li>バスボム</li>
+              <li>ボディスクラブ</li>
+              <li>入浴剤</li>
+              <li>ハンドクリーム</li>
+              <li>ボディクリーム</li>
+            </ul>
+          </div>
+          <div class="category-card">
+            <div class="card-badge">化粧品</div>
+            <h3>自然・有機</h3>
+            <p>自然由来成分に<br/>こだわった商品</p>
+            <hr class="card-divider" />
+            <ul>
+              <li>ボディミスト</li>
+              <li>オーガニック化粧品</li>
+              <li>エッセンシャルオイル</li>
+              <li>自然派石鹸</li>
+            </ul>
+          </div>
+          <div class="category-card">
+            <div class="card-badge">食品</div>
+            <h3>食品・飲料</h3>
+            <p>食品衛生法<br/>安全な食品類</p>
+            <hr class="card-divider" />
+            <ul>
+              <li>健康食品</li>
+              <li>飲料水</li>
+              <li>調理器具</li>
+              <li>食品保存容器</li>
+            </ul>
+          </div>
+          <div class="category-card">
+            <div class="card-badge">製品</div>
+            <h3>PSE対象電気製品</h3>
+            <p>電気用品<br/>安全法認証製品</p>
+            <hr class="card-divider" />
+            <ul>
+              <li>美容家電</li>
+              <li>充電器/アダプター</li>
+              <li>LED照明器具</li>
+              <li>小型電気製品</li>
+            </ul>
+          </div>
+          <div class="category-card">
+            <div class="card-badge">製品</div>
+            <h3>エアゾール製品</h3>
+            <p>高圧ガス<br/>保安法準拠製品</p>
+            <hr class="card-divider" />
+            <ul>
+              <li>ヘアスプレー</li>
+              <li>シェービングフォーム</li>
+              <li>保湿ミスト</li>
+              <li>サンスプレー</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ COUNSELING / CONTACT ═══ -->
+  <section class="section-counseling" id="counseling">
+    <div class="container">
+      <h2 class="section-title-large">お問い合わせ</h2>
+      <div class="contact-board">
+        <div class="board-clip">
+          <img src="images/board-clip.svg" alt="" />
+        </div>
+        <div class="contact-form-wrap">
+          <form class="contact-form" action="#" method="post">
+            <div class="form-row">
+              <div class="form-col">
+                <label>お名前</label>
+                <input type="text" placeholder="株式会社OOO" />
+              </div>
+              <div class="form-col form-col-textarea">
+                <label>お問い合わせ内容</label>
+                <textarea placeholder="質問内容を教えてください" rows="10"></textarea>
+                <p class="char-limit">500文字以内でご入力してください。</p>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-col">
+                <label>会社名（屋号）</label>
+                <input type="text" placeholder="株式会社OOO" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-col">
+                <label>メールアドレス</label>
+                <input type="email" placeholder="example@company.com" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-col">
+                <label>電話番号</label>
+                <input type="tel" placeholder="05-1234-5678" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-col">
+                <label>カテゴリを選択</label>
+                <div class="select-wrap">
+                  <select>
+                    <option value="">選択してください</option>
+                    <option>化粧品輸入代行</option>
+                    <option>物流代行</option>
+                    <option>販売支援</option>
+                    <option>認証試験代行</option>
+                    <option>その他</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+            <div class="form-notice">
+              <div class="notice-left">
+                <p>以上のフォームに必要事項をご記入いただき、お気軽にお問い合わせください。<br/>一営業日中に弊社担当からご連絡致します。<br/>お急ぎの場合は下記の電話番号にお問い合わせください。<br/>本社連絡先：03-6233-7416 / 受付時間：平日10:00〜18:00</p>
+              </div>
+              <div class="notice-right">
+                <p class="notice-title">プライバシーポリシー</p>
+                <p>当社は、送信された個人情報に関して、お客様に関わる付帯業務及びお問合わせなど、お客様より示された サービスの御利用の上に限り利用し、その他の転売や第三者への譲渡を一切行っておりません。</p>
+              </div>
+            </div>
+            <div class="form-bottom">
+              <label class="checkbox-wrap">
+                <input type="checkbox" />
+                <span>プライバシーポリシーに同意する。</span>
+              </label>
+              <button type="submit" class="btn-submit">送信する →</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo-col">
+        <img src="images/svg/logo.svg" alt="STAR COSME" class="footer-logo" />
+        <div class="footer-company">
+          <p>スターデザイン株式会社</p>
+          <p>〒169-0072　東京都新宿区大久保1-3-14　WBC6F</p>
+        </div>
+      </div>
+      <nav class="footer-nav">
+        <a href="#home">ホーム</a>
+        <div class="footer-nav-col">
+          <a href="#professional">化粧品輸入代行</a>
+          <a href="#service-map">物流代行</a>
+          <a href="#howtowork">販売支援</a>
+        </div>
+        <div class="footer-nav-col">
+          <a href="#howtowork">認証試験代行</a>
+          <a href="#counseling">よくあるご質問</a>
+          <a href="#">プライバシーポリシー</a>
+        </div>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

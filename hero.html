@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hero Section</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/hero.css" />
+</head>
+<body>
+<section class="hero" id="home">
+  <div class="hero-canvas">
+
+    <!-- ── 배경 ── -->
+    <div class="hero-sky"></div>
+    <div class="hero-sea"></div>
+    <div class="hero-grass"></div>
+    <div class="hero-road">
+      <img src="images/4c628ba470324c51b63618f6154b30c6fa99e3ee.svg" alt="" />
+    </div>
+
+    <!-- ── 로고 ── -->
+    <div class="hero-logo-block">
+      <img class="hero-logo" src="images/hero-logo-full.png" alt="STAR COSME" />
+      <p class="hero-catch">世界とつながる化粧品ビジネス</p>
+    </div>
+
+    <!-- ══ 건물 (PNG — breathe scale만, 위치 이동 없음) ══ -->
+
+    <!-- 배: x=129.95 y=603.31 w=434 h=232 -->
+    <div class="hero-el anim-breathe" style="left:6.77%;top:55.86%;width:22.60%;height:21.48%;--bd:0s">
+      <img src="images/ill-ship.png" alt="" />
+    </div>
+
+    <!-- 창고: x=1344.87 y=674 w=353 h=235 -->
+    <div class="hero-el anim-breathe" style="left:70.05%;top:62.41%;width:18.39%;height:21.76%;--bd:0.8s">
+      <img src="images/ill-warehouse.png" alt="" />
+    </div>
+
+    <!-- 매장: x=848.97 y=790.95 w=364 h=264 -->
+    <div class="hero-el anim-breathe" style="left:44.22%;top:73.24%;width:18.96%;height:24.44%;--bd:1.6s">
+      <img src="images/ill-store.png" alt="" />
+    </div>
+
+    <!-- ══ 나무·덤불 (극소 sway) ══ -->
+
+    <!-- 왼쪽 나무: x=73.20 y=787.97 w=185 h=117 -->
+    <div class="hero-el anim-sway" style="left:3.81%;top:72.96%;width:9.64%;height:10.83%;--sd:0s">
+      <img src="images/hero-trees-left.png" alt="" />
+    </div>
+
+    <!-- 가운데 작은 나무: x=575.73 y=807.87 w=101 h=98 -->
+    <div class="hero-el anim-sway" style="left:29.99%;top:74.80%;width:5.26%;height:9.07%;--sd:-1.2s">
+      <img src="images/hero-trees-center.png" alt="" />
+    </div>
+
+    <!-- 가운데 큰 나무: x=728.73 y=789.97 w=363 h=113 -->
+    <div class="hero-el anim-sway" style="left:37.95%;top:73.14%;width:18.91%;height:10.46%;--sd:-2.5s">
+      <img src="images/hero-trees-right.png" alt="" />
+    </div>
+
+    <!-- 왼쪽 덤불: x=0 y=984 w=274 h=94 -->
+    <div class="hero-el anim-sway" style="left:0%;top:91.11%;width:14.27%;height:8.70%;--sd:-0.7s">
+      <img src="images/ill-bushes-left.png" alt="" />
+    </div>
+
+    <!-- 오른쪽 덤불 (투명 SVG): x=1611.73 y=992 w=308 h=87 -->
+    <div class="hero-el anim-sway" style="left:83.94%;top:91.85%;width:16.04%;height:8.06%;--sd:-2.0s">
+      <img src="images/ill-bushes-right_0.svg" alt="" />
+    </div>
+
+    <!-- ══ 차량 (투명 SVG — drive bounce) ══ -->
+
+    <!-- 트럭: x=1229.32 y=829 w=200 h=108 -->
+    <div class="hero-el anim-drive" style="left:64.03%;top:76.76%;width:10.42%;height:10.00%;--dd:0s">
+      <img src="images/ill-truck_0.svg" alt="" />
+    </div>
+
+    <!-- 민트 차: x=274.80 y=870.77 w=127 h=67 -->
+    <div class="hero-el anim-drive" style="left:14.31%;top:80.63%;width:6.61%;height:6.20%;--dd:-0.5s">
+      <img src="images/ill-car-mint_0.svg" alt="" />
+    </div>
+
+    <!-- 노란 차: x=614.64 y=874.95 w=108 h=64 -->
+    <div class="hero-el anim-drive" style="left:32.01%;top:81.02%;width:5.63%;height:5.93%;--dd:-0.9s">
+      <img src="images/ill-car-yellow_0.svg" alt="" />
+    </div>
+
+    <!-- ══ 캐릭터 (투명 SVG — float) ══ -->
+
+    <!-- 손 흔드는 아이: x=224.95 y=925.36 w=51 h=71 -->
+    <div class="hero-el anim-float" style="left:11.72%;top:85.68%;width:2.66%;height:6.57%;--fd:-0.9s">
+      <img src="images/ill-kid-waving_0.svg" alt="" />
+    </div>
+
+    <!-- 페인터: x=373.81 y=936.94 w=123 h=98 -->
+    <div class="hero-el anim-float" style="left:19.47%;top:86.75%;width:6.41%;height:9.07%;--fd:-1.1s">
+      <img src="images/ill-painter_0.svg" alt="" />
+    </div>
+
+    <!-- 벤치 가족: x=577.82 y=973 w=107 h=86 -->
+    <div class="hero-el anim-float" style="left:30.09%;top:90.09%;width:5.57%;height:7.96%;--fd:-2.4s">
+      <img src="images/ill-bench-family_0.svg" alt="" />
+    </div>
+
+    <!-- 고양이: x=700.73 y=1036.91 w=26 h=25 -->
+    <div class="hero-el anim-float" style="left:36.50%;top:95.97%;width:1.35%;height:2.31%;--fd:-0.6s">
+      <img src="images/ill-cat_0.svg" alt="" />
+    </div>
+
+    <!-- 데스크 가이드: x=791.28 y=921.99 w=128 h=136 -->
+    <div class="hero-el anim-float" style="left:41.21%;top:85.37%;width:6.67%;height:12.59%;--fd:-3.2s">
+      <img src="images/ill-desk-guide_0.svg" alt="" />
+    </div>
+
+    <!-- 여성 캐릭터: x=738.95 y=928.79 w=39 h=91 -->
+    <div class="hero-el anim-float" style="left:38.49%;top:86.00%;width:2.03%;height:8.43%;--fd:-1.8s">
+      <img src="images/ill-woman_0.svg" alt="" />
+    </div>
+
+    <!-- 달리는 아이1: x=1383.01 y=961.99 w=57 h=77 -->
+    <div class="hero-el anim-run" style="left:72.03%;top:89.07%;width:2.97%;height:7.13%;--rd:-0.2s">
+      <img src="images/ill-kid-running1_0.svg" alt="" />
+    </div>
+
+    <!-- 달리는 아이2: x=1448.01 y=966.99 w=60 h=72 -->
+    <div class="hero-el anim-run" style="left:75.42%;top:89.53%;width:3.13%;height:6.67%;--rd:-0.4s">
+      <img src="images/ill-kid-running2_0.svg" alt="" />
+    </div>
+
+    <!-- 자전거: x=1533.21 y=941.98 w=101 h=91 -->
+    <div class="hero-el anim-drive" style="left:79.85%;top:87.22%;width:5.26%;height:8.43%;--dd:-1.3s">
+      <img src="images/ill-bicycle_0.svg" alt="" />
+    </div>
+
+    <!-- 가족 (가리키기): x=1739.73 y=898.98 w=91 h=97 -->
+    <div class="hero-el anim-float" style="left:90.61%;top:83.24%;width:4.74%;height:8.98%;--fd:-2.8s">
+      <img src="images/ill-family_0.svg" alt="" />
+    </div>
+
+  </div>
+</section>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hero — Tablet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/hero-tablet.css" />
+</head>
+<body>
+<section class="hero-tab" id="home">
+  <!--
+    캔버스: 1024 × 768
+    모든 위치는 % (left = x/1024*100, top = y/768*100)
+  -->
+  <div class="tab-canvas">
+
+    <!-- ══════════════════════════════════════════
+         정적 배경 레이어 (CSS 색상)
+    ══════════════════════════════════════════ -->
+    <div class="tab-sky"></div>      <!-- y=0   h=548 → 71.35% -->
+    <div class="tab-sea"></div>      <!-- y=548 h=64  → 8.33%  -->
+    <div class="tab-grass"></div>    <!-- y=612 h=156 → 20.31% -->
+
+    <!-- 도로 SVG: y=646.9 h=45 -->
+    <div class="tab-el tab-static" style="left:0%;top:84.24%;width:100%;height:5.86%">
+      <img src="images/tab-road.png" alt="" />
+    </div>
+
+    <!-- ══════════════════════════════════════════
+         정적 건물 (SVG → 무한 확대 선명)
+    ══════════════════════════════════════════ -->
+
+    <!-- 산 SVG: x=796 y=501 w=224 h=48 -->
+    <div class="tab-el tab-static" style="left:77.73%;top:65.23%;width:21.88%;height:6.25%">
+      <img src="images/tab-mountain-best.svg" alt="" />
+    </div>
+
+    <!-- 배 (PNG — SVG 조각이 많아 PNG 유지): x=27 y=437.7 w=289 h=154.7 -->
+    <div class="tab-el tab-static" style="left:2.64%;top:57.00%;width:28.22%;height:20.14%">
+      <img src="images/tab-ship.png" alt="" style="image-rendering:-webkit-optimize-contrast" />
+    </div>
+
+    <!-- 창고 (PNG — SVG 데이터 없음): x=715.8 y=491 w=236 h=157 -->
+    <div class="tab-el tab-static" style="left:69.90%;top:63.93%;width:23.05%;height:20.44%">
+      <img src="images/tab-warehouse.png" alt="" style="image-rendering:-webkit-optimize-contrast" />
+    </div>
+
+    <!-- 매장 SVG: x=438.5 y=571.2 w=255 h=179 -->
+    <div class="tab-el tab-static" style="left:42.82%;top:74.38%;width:24.90%;height:23.31%">
+      <img src="images/tab-store-best.svg" alt="" />
+    </div>
+
+    <!-- 전봇대 SVG: x=946 y=529 w=35 h=118 -->
+    <div class="tab-el tab-static" style="left:92.38%;top:68.88%;width:3.42%;height:15.36%">
+      <img src="images/tab-powerline-best.svg" alt="" />
+    </div>
+
+    <!-- ══════════════════════════════════════════
+         정적 나무·덤불
+    ══════════════════════════════════════════ -->
+
+    <!-- 왼쪽 나무 (PNG): x=29.6 y=565.7 w=123 h=77 -->
+    <div class="tab-el tab-static" style="left:2.89%;top:73.66%;width:12.01%;height:10.03%">
+      <img src="images/tab-trees-left.png" alt="" style="image-rendering:-webkit-optimize-contrast" />
+    </div>
+
+    <!-- 가운데 작은 나무 (PNG): x=329 y=577.7 w=66 h=65 -->
+    <div class="tab-el tab-static" style="left:32.13%;top:75.22%;width:6.45%;height:8.46%">
+      <img src="images/tab-trees-center.png" alt="" style="image-rendering:-webkit-optimize-contrast" />
+    </div>
+
+    <!-- 가운데 큰 나무 (PNG): x=409.9 y=565.7 w=220 h=77 -->
+    <div class="tab-el tab-static" style="left:40.03%;top:73.66%;width:21.48%;height:10.03%">
+      <img src="images/tab-trees-right.png" alt="" style="image-rendering:-webkit-optimize-contrast" />
+    </div>
+
+    <!-- 왼쪽 덤불 SVG: x=0 y=704 w=182 h=63 -->
+    <div class="tab-el tab-static" style="left:0%;top:91.67%;width:17.77%;height:8.20%">
+      <img src="images/tab-bushes-left-best.svg" alt="" />
+    </div>
+
+    <!-- 오른쪽 덤불 SVG: x=819 y=713 w=206 h=55 -->
+    <div class="tab-el tab-static" style="left:79.98%;top:92.84%;width:20.12%;height:7.16%">
+      <img src="images/tab-bushes-right-best.svg" alt="" />
+    </div>
+
+    <!-- ══════════════════════════════════════════
+         로고 (static)
+    ══════════════════════════════════════════ -->
+    <!-- logo: x=212 y=237 w=600 h=74.1 -->
+    <div class="tab-el tab-static tab-logo-wrap" style="left:20.70%;top:30.86%;width:58.59%;height:9.65%">
+      <img src="images/tab-logo.png" alt="STAR COSME" />
+      <p class="tab-catch">世界とつながる化粧品ビジネス</p>
+    </div>
+
+    <!-- ══════════════════════════════════════════
+         ☁️ 떠다니는 구름·향수 (float-cloud)
+    ══════════════════════════════════════════ -->
+
+    <!-- cloud-lotion: x=407.1 y=456.1 w=44 h=40 -->
+    <div class="tab-el anim-cloud" style="left:39.76%;top:59.39%;width:4.30%;height:5.21%;--cd:-1.0s">
+      <img src="images/tab-cloud-lotion_0.svg" alt="" />
+    </div>
+
+    <!-- cloud-perfume: x=66.9 y=384.7 w=36 h=36 -->
+    <div class="tab-el anim-cloud" style="left:6.53%;top:50.09%;width:3.52%;height:4.69%;--cd:-2.5s">
+      <img src="images/tab-cloud-perfume_0.svg" alt="" />
+    </div>
+
+    <!-- cloud-shadow: x=823.9 y=346 w=58 h=38 -->
+    <div class="tab-el anim-cloud" style="left:80.46%;top:45.05%;width:5.66%;height:4.95%;--cd:-0.7s">
+      <img src="images/tab-cloud-shadow_0.svg" alt="" />
+    </div>
+
+    <!-- ══════════════════════════════════════════
+         🌊 파도 (anim-wave)
+    ══════════════════════════════════════════ -->
+
+    <!-- wave-01: x=336.8 y=554.7 w=49 h=13 -->
+    <div class="tab-el anim-wave" style="left:32.89%;top:72.23%;width:4.79%;height:1.69%;--wd:0s">
+      <img src="images/tab-wave-01_0.svg" alt="" />
+    </div>
+
+    <!-- wave-02: x=413.9 y=576.8 w=32 h=9 -->
+    <div class="tab-el anim-wave" style="left:40.42%;top:75.10%;width:3.13%;height:1.17%;--wd:-1.2s">
+      <img src="images/tab-wave-02_0.svg" alt="" />
+    </div>
+
+    <!-- wave-03: x=630.9 y=562.8 w=49 h=13 -->
+    <div class="tab-el anim-wave" style="left:61.61%;top:73.28%;width:4.79%;height:1.69%;--wd:-0.6s">
+      <img src="images/tab-wave-03_0.svg" alt="" />
+    </div>
+
+    <!-- ══════════════════════════════════════════
+         🚗 차량 (anim-drive — 투명 SVG)
+    ══════════════════════════════════════════ -->
+
+    <!-- truck: x=675.6 y=597 w=134 h=72 -->
+    <div class="tab-el anim-drive" style="left:65.98%;top:77.73%;width:13.09%;height:9.38%;--dd:0s">
+      <img src="images/tab-truck_0.svg" alt="" />
+    </div>
+
+    <!-- car-mint: x=144.1 y=623.9 w=84.7 h=44.7 -->
+    <div class="tab-el anim-drive" style="left:14.07%;top:81.24%;width:8.27%;height:5.82%;--dd:-0.5s">
+      <img src="images/tab-car-mint_0.svg" alt="" />
+    </div>
+
+    <!-- car-yellow: x=339.1 y=628.1 w=72 h=42.7 -->
+    <div class="tab-el anim-drive" style="left:33.12%;top:81.78%;width:7.03%;height:5.56%;--dd:-0.9s">
+      <img src="images/tab-car-yellow_0.svg" alt="" />
+    </div>
+
+    <!-- ══════════════════════════════════════════
+         👤 캐릭터 (anim-float — 투명 SVG)
+    ══════════════════════════════════════════ -->
+
+    <!-- kid-waving: x=84.1 y=670 w=28 h=40 -->
+    <div class="tab-el anim-float" style="left:8.21%;top:87.24%;width:2.73%;height:5.21%;--fd:-0.9s">
+      <img src="images/tab-kid-waving_0.svg" alt="" />
+    </div>
+
+    <!-- painter: x=211 y=681 w=64 h=51 -->
+    <div class="tab-el anim-float" style="left:20.61%;top:88.67%;width:6.25%;height:6.64%;--fd:-1.4s">
+      <img src="images/tab-painter_0.svg" alt="" />
+    </div>
+
+    <!-- bench-family: x=306 y=703 w=56 h=46 -->
+    <div class="tab-el anim-float" style="left:29.88%;top:91.54%;width:5.47%;height:5.99%;--fd:-2.4s">
+      <img src="images/tab-bench-family_0.svg" alt="" />
+    </div>
+
+    <!-- cat: x=366 y=731 w=18 h=17 -->
+    <div class="tab-el anim-float" style="left:35.74%;top:95.18%;width:1.76%;height:2.21%;--fd:-0.6s">
+      <img src="images/tab-cat_0.svg" alt="" />
+    </div>
+
+    <!-- woman: x=367.2 y=653.9 w=30 h=70 -->
+    <div class="tab-el anim-float" style="left:35.86%;top:85.14%;width:2.93%;height:9.11%;--fd:-1.8s">
+      <img src="images/tab-woman_0.svg" alt="" />
+    </div>
+
+    <!-- desk-guide: x=404.5 y=659.2 w=86 h=91 -->
+    <div class="tab-el anim-float" style="left:39.50%;top:85.83%;width:8.40%;height:11.85%;--fd:-3.2s">
+      <img src="images/tab-desk-guide_0.svg" alt="" />
+    </div>
+
+    <!-- kid-running1: x=742.1 y=691.1 w=38 h=51.3 -->
+    <div class="tab-el anim-run" style="left:72.47%;top:89.99%;width:3.71%;height:6.68%;--rd:-0.2s">
+      <img src="images/tab-kid-running1_0.svg" alt="" />
+    </div>
+
+    <!-- kid-running2: x=791.1 y=692.7 w=41 h=48 -->
+    <div class="tab-el anim-run" style="left:77.26%;top:90.20%;width:4.00%;height:6.25%;--rd:-0.4s">
+      <img src="images/tab-kid-running2_0.svg" alt="" />
+    </div>
+
+    <!-- bicycle: x=798.2 y=677 w=70.2 h=60.2 -->
+    <div class="tab-el anim-drive" style="left:77.95%;top:88.15%;width:6.86%;height:7.84%;--dd:-1.3s">
+      <img src="images/tab-bicycle_0.svg" alt="" />
+    </div>
+
+    <!-- family: x=894.1 y=667 w=61 h=65 -->
+    <div class="tab-el anim-float" style="left:87.31%;top:86.85%;width:5.96%;height:8.46%;--fd:-2.8s">
+      <img src="images/tab-family_0.svg" alt="" />
+    </div>
+
+  </div>
+</section>
+</body>
+</html>
